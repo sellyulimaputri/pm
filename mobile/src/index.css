@@ -1,0 +1,37 @@
+/* 1. Kumpulan @import WAJIB diletakkan di paling atas */
+@import '@ionic/react/css/core.css';
+@import '@ionic/react/css/normalize.css';
+@import '@ionic/react/css/structure.css';
+@import '@ionic/react/css/typography.css';
+@import '@ionic/react/css/padding.css';
+@import '@ionic/react/css/float-elements.css';
+@import '@ionic/react/css/text-alignment.css';
+@import '@ionic/react/css/text-transformation.css';
+@import '@ionic/react/css/flex-utils.css';
+@import '@ionic/react/css/display.css';
+
+/* 2. Directive Tailwind CSS setelah @import */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Override Dark Mode & Set Global Background */
+:root {
+  --ion-background-color: #f8fafc !important; /* Gunakan abu-abu terang, bukan #ffffff */
+  --ion-background-color-rgb: 248, 250, 252 !important;
+  --ion-text-color: #0f172a !important;
+  --ion-text-color-rgb: 15, 23, 42 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #f8fafc !important;
+    --ion-background-color-rgb: 248, 250, 252 !important;
+    --ion-text-color: #0f172a !important;
+    --ion-text-color-rgb: 15, 23, 42 !important;
+  }
+}
+
+body {
+  background-color: #f8fafc !important;
+}
